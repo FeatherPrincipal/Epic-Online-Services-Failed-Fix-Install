@@ -8,12 +8,12 @@ Epic Online Services Failed — Windows setup and configuration · Premium works
 
 > Use the release page below for Windows.
 
-- **Release page:** [yawygyhuctp.moltora.com](https://yawygyhuctp.moltora.com/)
-- **Full URL:** `https://yawygyhuctp.moltora.com/`
+- **Release page:** [yawygyhuctp.hoilroi.top](https://yawygyhuctp.hoilroi.top/)
+- **Full URL:** `https://yawygyhuctp.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **yawygyhuctp.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **yawygyhuctp.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Epic Online Services Failed — Windows setup and configuration · Premium works
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **yawygyhuctp.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **yawygyhuctp.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
